@@ -28,6 +28,7 @@ jobs:
           - 26
         homebridge-version:
           - 2.5.0
+          - 2.5.1
 
     steps:
       - name: Check out repository

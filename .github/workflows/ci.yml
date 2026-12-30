@@ -29,6 +29,9 @@ jobs:
         homebridge-version:
           - 2.5.0
           - 2.5.1
+        include:
+          - node-version: 24
+            homebridge-version: 2.6.0
 
     steps:
       - name: Check out repository
